@@ -1,0 +1,1038 @@
+[
+ {
+  "file": "vaso.stl",
+  "colore": "marrone",
+  "pos": [
+   0.0,
+   0.0,
+   14.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "piedistallo.stl",
+  "colore": "marrone",
+  "pos": [
+   0.0,
+   0.0,
+   14.0
+  ],
+  "rot": [
+   180.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "porta_luna_corpo.stl",
+  "colore": "marrone",
+  "pos": [
+   0.0,
+   38.0,
+   136.0
+  ],
+  "rot": [
+   90.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "porta_luna_coperchio.stl",
+  "colore": "marrone",
+  "pos": [
+   0.0,
+   22.0,
+   136.0
+  ],
+  "rot": [
+   -90.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   -12.0,
+   3.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_ramo_1.stl",
+  "colore": "marrone",
+  "pos": [
+   -28.518162857889596,
+   7.67939388372299,
+   84.32037299881833
+  ],
+  "rot": [
+   -29.95230659350245,
+   -42.84450469711202,
+   21.397738545200998
+  ]
+ },
+ {
+  "file": "bonsai_ramo_2.stl",
+  "colore": "marrone",
+  "pos": [
+   9.388768118506817,
+   13.167712840447768,
+   118.04324887900674
+  ],
+  "rot": [
+   -26.004500908626653,
+   63.99788173928069,
+   -23.675079117978818
+  ]
+ },
+ {
+  "file": "bonsai_ramo_3.stl",
+  "colore": "marrone",
+  "pos": [
+   -4.979986605122214,
+   15.524493573002145,
+   124.13039634248761
+  ],
+  "rot": [
+   -34.17222478378366,
+   -52.0298939001587,
+   28.155302388067756
+  ]
+ },
+ {
+  "file": "bonsai_ramo_4.stl",
+  "colore": "marrone",
+  "pos": [
+   15.275322473057464,
+   20.837739344550982,
+   145.77294833919026
+  ],
+  "rot": [
+   -37.421570076549024,
+   47.58836499946293,
+   -29.463303544600006
+  ]
+ },
+ {
+  "file": "bonsai_ramo_5.stl",
+  "colore": "marrone",
+  "pos": [
+   -9.410254554012717,
+   3.245213570607699,
+   84.03973238023143
+  ],
+  "rot": [
+   48.15559898768492,
+   55.79176985596943,
+   42.72271247534462
+  ]
+ },
+ {
+  "file": "bonsai_ramo_6.stl",
+  "colore": "marrone",
+  "pos": [
+   -15.00430082189596,
+   3.849674473132212,
+   108.49777414775123
+  ],
+  "rot": [
+   44.00577409351518,
+   -26.05624024944767,
+   -22.989930155696502
+  ]
+ },
+ {
+  "file": "bonsai_ramo_7.stl",
+  "colore": "marrone",
+  "pos": [
+   2.954604827862358,
+   24.33270152581624,
+   142.071492798704
+  ],
+  "rot": [
+   -63.57499560399528,
+   -17.74587782410197,
+   31.52224203088902
+  ]
+ },
+ {
+  "file": "bonsai_chioma_1.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -47.0,
+   14.0,
+   110.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_2.stl",
+  "colore": "glow_verde",
+  "pos": [
+   43.0,
+   16.0,
+   140.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_3.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -34.0,
+   22.0,
+   151.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_4.stl",
+  "colore": "glow_verde",
+  "pos": [
+   36.0,
+   27.0,
+   167.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_5.stl",
+  "colore": "glow_verde",
+  "pos": [
+   34.0,
+   -5.0,
+   111.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_6.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -29.0,
+   -9.0,
+   134.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_7.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -17.0,
+   48.0,
+   164.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "bonsai_chioma_8.stl",
+  "colore": "glow_verde",
+  "pos": [
+   0.0,
+   25.0,
+   177.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "piastrina_comandi.stl",
+  "colore": "marrone",
+  "pos": [
+   -35.99999999999999,
+   57.20000000000001,
+   35.0
+  ],
+  "rot": [
+   -78.69006752597979,
+   -0.0,
+   180.0
+  ]
+ },
+ {
+  "file": "albero_1_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   -70.0,
+   -8.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_1_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   -70.0,
+   -8.0,
+   91.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_2_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   -52.0,
+   48.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_2_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   -52.0,
+   48.0,
+   98.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_3_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   52.0,
+   48.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_3_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   52.0,
+   48.0,
+   104.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_4_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   72.0,
+   3.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_4_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   72.0,
+   3.0,
+   88.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_5_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   -54.0,
+   -34.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_5_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   -54.0,
+   -34.0,
+   78.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_6_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   2.0,
+   48.5,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_6_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   2.0,
+   48.5,
+   83.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_7_tronco.stl",
+  "colore": "marrone",
+  "pos": [
+   -31.0,
+   -44.0,
+   58.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "albero_7_chioma.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   -31.0,
+   -44.0,
+   73.4
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "roccia_1.stl",
+  "colore": "grigio",
+  "pos": [
+   -37.0,
+   -17.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "roccia_2.stl",
+  "colore": "grigio",
+  "pos": [
+   -22.0,
+   -28.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "roccia_3.stl",
+  "colore": "grigio",
+  "pos": [
+   51.0,
+   11.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "roccia_4.stl",
+  "colore": "grigio",
+  "pos": [
+   61.0,
+   -46.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "roccia_5.stl",
+  "colore": "grigio",
+  "pos": [
+   -76.0,
+   45.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "lanterna_corpo.stl",
+  "colore": "grigio",
+  "pos": [
+   76.0,
+   -31.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "lanterna_tetto.stl",
+  "colore": "grigio",
+  "pos": [
+   76.0,
+   -31.0,
+   91.8
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "lanterna_fiamma.stl",
+  "colore": "glow_verde",
+  "pos": [
+   76.0,
+   -31.0,
+   82.5
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "laghetto.stl",
+  "colore": "glow_celeste",
+  "pos": [
+   18.0,
+   -30.0,
+   57.6
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "ponte_corpo.stl",
+  "colore": "marrone",
+  "pos": [
+   11,
+   -29,
+   60
+  ],
+  "rot": [
+   90.0,
+   0.0,
+   90.0
+  ]
+ },
+ {
+  "file": "ponte_parapetto.stl",
+  "colore": "marrone",
+  "pos": [
+   9.0,
+   -29.0,
+   60.0
+  ],
+  "rot": [
+   90.0,
+   0.0,
+   90.0
+  ]
+ },
+ {
+  "file": "ponte_parapetto.stl",
+  "colore": "marrone",
+  "pos": [
+   25.0,
+   -29.0,
+   60.0
+  ],
+  "rot": [
+   90.0,
+   0.0,
+   -90.0
+  ]
+ },
+ {
+  "file": "ninfea_1.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -4.0,
+   -26.0,
+   60.15
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   70.0
+  ]
+ },
+ {
+  "file": "fiore_loto.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   -4.0,
+   -26.0,
+   61.7
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "ninfea_2.stl",
+  "colore": "glow_verde",
+  "pos": [
+   5.0,
+   -39.0,
+   60.15
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   140.0
+  ]
+ },
+ {
+  "file": "ninfea_3.stl",
+  "colore": "glow_verde",
+  "pos": [
+   38.0,
+   -22.0,
+   60.15
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   210.0
+  ]
+ },
+ {
+  "file": "fiore_loto.stl",
+  "colore": "glow_rosso",
+  "pos": [
+   38.0,
+   -22.0,
+   61.7
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_grande_gambo.stl",
+  "colore": "bianco",
+  "pos": [
+   -82.5,
+   -34.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_grande_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -82.5,
+   -34.0,
+   73.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_gambo.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -73.5,
+   -38.4,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -73.5,
+   -38.4,
+   69.5
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_gambo.stl",
+  "colore": "bianco",
+  "pos": [
+   -74.5,
+   -29.4,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -74.5,
+   -29.4,
+   67.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_grande_gambo.stl",
+  "colore": "glow_viola",
+  "pos": [
+   59.0,
+   -5.5,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_grande_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   59.0,
+   -5.5,
+   73.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_gambo.stl",
+  "colore": "bianco",
+  "pos": [
+   50.0,
+   -10.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   50.0,
+   -10.0,
+   69.5
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_gambo.stl",
+  "colore": "glow_viola",
+  "pos": [
+   57.5,
+   -14.7,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   57.5,
+   -14.7,
+   67.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_gambo.stl",
+  "colore": "bianco",
+  "pos": [
+   -29.5,
+   48.0,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_medio_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -29.5,
+   48.0,
+   69.5
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_gambo.stl",
+  "colore": "bianco",
+  "pos": [
+   -22.0,
+   45.2,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "fungo_piccolo_cappello.stl",
+  "colore": "glow_viola",
+  "pos": [
+   -22.0,
+   45.2,
+   67.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "cipresso_1_verde.stl",
+  "colore": "glow_verde",
+  "pos": [
+   15.953456126651488,
+   12.516410945890648,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "ciuffo_1_verde.stl",
+  "colore": "glow_verde",
+  "pos": [
+   72.56082949631303,
+   47.669698462977,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "ciuffo_2_celeste.stl",
+  "colore": "glow_celeste",
+  "pos": [
+   40.7420260372412,
+   -47.41243282486512,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "muschio_1_verde.stl",
+  "colore": "glow_verde",
+  "pos": [
+   -80.55418537659847,
+   6.763622307903155,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "muschio_2_verde.stl",
+  "colore": "glow_verde",
+  "pos": [
+   18.13794941573218,
+   46.66683449149594,
+   59.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "file": "piano_sabbia.stl",
+  "colore": "bianco",
+  "pos": [
+   0.0,
+   0.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+]
