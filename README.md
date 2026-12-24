@@ -52,7 +52,7 @@ The glow comes from **phosphorescent filament**, charged by a 12 V UV strip hidd
 
 ## 3D printing
 
-The finished garden is **200×130×224 mm**. It has 73 parts plus 19 alignment pins, each in **a single colour**, so a multi-colour printer is not needed. Branches and canopies have D-shaped pins and only fit one way.
+The finished garden is **200×130×224 mm**. It has 74 parts plus 19 alignment pins, each in **a single colour**, so a multi-colour printer is not needed. Branches and canopies have D-shaped pins and only fit one way.
 
 | Filament | Used for | Weight |
 |---|---|---|
@@ -82,6 +82,8 @@ The finished garden is **200×130×224 mm**. It has 73 parts plus 19 alignment p
 | Mushrooms | 17 min | 3 g |
 
 Times and weights come from slicing with a Kobra 3 Max profile: about **19 hours and 420 g** in total.
+
+A ready project for the Kobra 3 Max is in [`downloads/zen_garden_kobra3max.3mf`](downloads/zen_garden_kobra3max.3mf) (Anycubic Slicer Next): 9 plates, one filament per plate, with quantities, walls and brims already set.
 
 ![All printed parts, numbered](images/parts.png)
 
